@@ -1,8 +1,8 @@
 # 🔒 Veille CVE automatique — veridian-analytics
 
 > **Généré par** : `veridian-infra/.github/workflows/cron-trivy.yml`
-> **Dernier run** : 2026-12-11 05:15 UTC
-> **Run URL** : local-cron@mail.mybigserveur.local:2026-12-11
+> **Dernier run** : 2026-12-12 05:15 UTC
+> **Run URL** : local-cron@mail.mybigserveur.local:2026-12-12
 > **Image scannée** : `ghcr.io/christ-roy/analytics:latest`
 > **CVE bruts détectés** : 0 (avant filtrage)
 > **Scoring** : `veridian-infra/ci/trivy-scoring.yml`
