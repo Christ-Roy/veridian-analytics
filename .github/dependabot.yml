@@ -16,6 +16,10 @@ updates:
         update-types: [minor, patch]
       majeures:
         update-types: [major]
+    ignore:
+      # dépôt de l'ancien Analytics (Next.js/Prisma), sans prod depuis le G3 Rybbit : aucune majeure ne mérite une migration (Prisma 7, Tailwind 4, Zod 4, TypeScript 7, Node 26) ; archiver le dépôt est la sortie
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: docker
     directories: [/]
     schedule: { interval: weekly, day: tuesday, time: "04:58", timezone: Europe/Paris }
@@ -24,6 +28,10 @@ updates:
         update-types: [minor, patch]
       images-majeures:
         update-types: [major]
+    ignore:
+      # dépôt de l'ancien Analytics (Next.js/Prisma), sans prod depuis le G3 Rybbit : aucune majeure ne mérite une migration (Prisma 7, Tailwind 4, Zod 4, TypeScript 7, Node 26) ; archiver le dépôt est la sortie
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly, day: tuesday, time: "04:58", timezone: Europe/Paris }
